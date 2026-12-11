@@ -1,214 +1,302 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Pragati Patil — Java Backend Developer with 3.2 years of experience in Java, Spring Boot, Microservices, and Cloud Technologies.">
-    <title>Pragati Patil | Java Backend Developer</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-    <link rel="stylesheet" href="./style.css?v=11">
-    <style>
-        body {
-            margin: 0;
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            background-color: #f8f8f4;
-            color: #1f2923;
-        }
-
-        .site-header {
-            position: relative;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            max-width: 720px;
-            margin: 0 auto;
-            padding: 18px 24px;
-        }
-
-        .brand-name {
-            font-size: 1.15rem;
-            font-weight: 700;
-            text-decoration: none;
-            color: #1f2923;
-        }
-
-        .menu-toggle {
-            padding: 8px 16px;
-            border-radius: 999px;
-            border: 1px solid #d5d9ce;
-            background: #ffffff;
-            color: #1f2923;
-            font-size: 0.9rem;
-            font-weight: 500;
-            cursor: pointer;
-        }
-
-        .menu-drawer {
-            display: none;
-            position: absolute;
-            top: 64px;
-            right: 24px;
-            z-index: 20;
-            flex-direction: column;
-            gap: 10px;
-            min-width: 180px;
-            padding: 16px 18px;
-            border-radius: 14px;
-            background: #ffffff;
-            border: 1px solid #e2e6dc;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-        }
-
-        .menu-drawer.open {
-            display: flex;
-        }
-
-        .menu-drawer a {
-            text-decoration: none;
-            color: #1f2923;
-            font-size: 0.95rem;
-            padding: 4px 0;
-        }
-
-        .minimal-hero {
-            max-width: 540px;
-            margin: 0 auto;
-            padding: 12px 24px 48px;
-        }
-
-        .photo-box img {
-            width: 100%;
-            max-height: 360px;
-            object-fit: cover;
-            object-position: top center;
-            border-radius: 16px;
-            display: block;
-        }
-
-        .intro-box {
-            margin-top: 22px;
-        }
-
-        .role-label {
-            font-size: 0.78rem;
-            font-weight: 600;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: #4a5d50;
-            margin: 0;
-        }
-
-        .intro-box h1 {
-            font-size: 2.1rem;
-            line-height: 1.15;
-            margin: 6px 0 12px;
-        }
-
-        .intro-box h1 span {
-            color: #2f5d3a;
-        }
-
-        .bio-text {
-            font-size: 0.98rem;
-            line-height: 1.6;
-            color: #3a473f;
-            margin: 0 0 18px;
-        }
-
-        .skill-list {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-
-        .skill-list li {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            padding: 6px 12px;
-            border-radius: 999px;
-            background: #eef1e8;
-            border: 1px solid #dfe4d7;
-            font-size: 0.85rem;
-            font-weight: 500;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pragati Patil | Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="page-shell">
+    <!-- Top Navigation -->
+    <header class="navbar" id="top">
+      <div class="container nav-inner">
+        <a href="#home" class="brand">
+          <span class="brand-logo" aria-hidden="true">PP</span>
+          <span class="brand-name">Pragati Patil</span>
+        </a>
 
-<header class="site-header">
-    <a href="./index.html" class="brand-name">Pragati Patil</a>
+        <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
 
-    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" onclick="toggleMenu()">
-        Menu
-    </button>
+        <div class="nav-actions">
+          <a href="Pragati_Patil_Resume.pdf" download class="btn btn-gold btn-sm">
+            <i class="fa-solid fa-download"></i> Download Resume
+          </a>
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
 
-    <nav id="mobile-menu" class="menu-drawer" aria-label="Primary navigation">
-        <a href="./index.html" onclick="closeMenu()">Home</a>
-        <a href="./about.html" onclick="closeMenu()">About</a>
-        <a href="./skills.html" onclick="closeMenu()">Skills</a>
-        <a href="./experience.html" onclick="closeMenu()">Experience</a>
-        <a href="./projects.html" onclick="closeMenu()">Projects</a>
-        <a href="./education.html" onclick="closeMenu()">Education</a>
-        <a href="./contact.html" onclick="closeMenu()">Contact</a>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <div class="shape-circle-1"></div>
+        <div class="shape-circle-2"></div>
+        <div class="shape-gold-arc"></div>
+        <div class="dots-grid dots-top-right"></div>
+        <div class="dots-grid dots-bottom-center"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-greeting">Hello, <span>I'm</span></p>
+          <h1 class="hero-title">Pragati <span class="text-gold">Patil</span></h1>
+          <div class="hero-role">
+            <span class="role-bar"></span>
+            <h2>Software Engineer</h2>
+          </div>
+          <p class="hero-bio">
+            Passionate Java Backend Developer with 3+ years of experience in building scalable and efficient applications using Java, Spring Boot, Microservices and Cloud Technologies.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-gold">
+              <i class="fa-solid fa-paper-plane"></i> Let's Connect
+            </a>
+            <a href="#projects" class="btn btn-outline-light">
+              <i class="fa-solid fa-code"></i> View My Projects
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:pragati.patil@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="tel:+919876543210" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-wrapper">
+              <img src="file_0000000000cc8211afa673f22eb4dc6c.png" alt="Pragati Patil Portrait" class="portrait-img" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Curved Wave Divider -->
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M0,96 C380,145 960,15 1440,65 L1440,120 L0,120 Z" fill="#F4B41A"></path>
+          <path d="M0,108 C420,148 990,32 1440,84 L1440,120 L0,120 Z" fill="#F3F6FB"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Main Dashboard Bento Grid -->
+    <main class="main-content">
+      <div class="container bento-grid">
+        <!-- Row 1: About Me + My Skills -->
+        <section class="card card-about" id="about">
+          <div class="card-header">
+            <div class="card-title-group">
+              <span class="section-icon"><i class="fa-solid fa-user"></i></span>
+              <h2>About Me</h2>
+            </div>
+            <button class="accordion-toggle" aria-label="Toggle About Me">
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+          </div>
+          <div class="card-body">
+            <p>
+              I am a Software Engineer with a strong foundation in Java and Spring Boot. I love solving complex problems, learning new technologies and contributing to impactful projects.
+            </p>
+            <a href="#experience" class="btn-pill-outline">
+              Know More <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </section>
+
+        <section class="card card-skills" id="skills">
+          <div class="card-header">
+            <div class="card-title-group">
+              <span class="section-icon"><i class="fa-solid fa-gear"></i></span>
+              <h2>My Skills</h2>
+            </div>
+            <button class="accordion-toggle" aria-label="Toggle Skills">
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+          </div>
+          <div class="card-body">
+            <div class="skills-grid">
+              <div class="skill-chip"><i class="fa-brands fa-java" style="color:#E76F00;"></i><span>Java</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-leaf" style="color:#6DB33F;"></i><span>Spring Boot</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-cubes" style="color:#2563EB;"></i><span>Microservices</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-code" style="color:#0F294A;"></i><span>REST APIs</span></div>
+
+              <div class="skill-chip"><i class="fa-solid fa-database" style="color:#336791;"></i><span>PostgreSQL</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-layer-group" style="color:#59666C;"></i><span>Hibernate</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-cloud" style="color:#4285F4;"></i><span>GCP</span></div>
+              <div class="skill-chip"><i class="fa-brands fa-angular" style="color:#DD0031;"></i><span>Angular</span></div>
+
+              <div class="skill-chip"><i class="fa-solid fa-feather-pointed" style="color:#C71A36;"></i><span>Maven</span></div>
+              <div class="skill-chip"><i class="fa-brands fa-git-alt" style="color:#F05032;"></i><span>Git</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-lightbulb" style="color:#F4B41A;"></i><span>Problem Solving</span></div>
+              <div class="skill-chip"><i class="fa-solid fa-people-group" style="color:#1D4ED8;"></i><span>Team Collaboration</span></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Row 2: Work Experience + My Projects -->
+        <section class="card card-experience" id="experience">
+          <div class="card-banner-header">
+            <div class="card-title-group">
+              <span class="banner-icon"><i class="fa-solid fa-briefcase"></i></span>
+              <h2>Work Experience</h2>
+            </div>
+            <a href="#experience" class="view-all-link light">View All <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="card-body experience-body">
+            <div class="company-badge">
+              <i class="fa-solid fa-building-shield"></i>
+              <strong>Triarq</strong>
+              <span>Health India</span>
+            </div>
+            <div class="experience-details">
+              <h3>Triarq Health India</h3>
+              <p class="exp-meta">Software Engineer &nbsp;|&nbsp; Aug 2021 – May 2025 &nbsp;|&nbsp; Pune</p>
+              <ul class="exp-list">
+                <li>Developed and maintained scalable healthcare applications using Java, Spring Boot and Microservices.</li>
+                <li>Worked with PostgreSQL, REST APIs and GCP (GKE, Cloud Run).</li>
+                <li>Collaborated with cross-functional teams.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="card card-projects" id="projects">
+          <div class="card-header">
+            <div class="card-title-group">
+              <span class="section-icon"><i class="fa-solid fa-code"></i></span>
+              <h2>My Projects</h2>
+            </div>
+            <a href="#projects" class="view-all-link dark">View All <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="card-body">
+            <div class="projects-grid">
+              <article class="project-subcard">
+                <div class="project-top">
+                  <div class="project-logo pink"><i class="fa-solid fa-heart-pulse"></i></div>
+                  <h3>QConstrue</h3>
+                </div>
+                <p>A healthcare platform for managing construction and compliance workflows.</p>
+                <div class="tech-tags">
+                  <span>Java 17</span>
+                  <span>Spring Boot</span>
+                  <span>PostgreSQL</span>
+                </div>
+                <a href="#" class="btn-navy-pill">View Project <i class="fa-solid fa-arrow-right"></i></a>
+              </article>
+
+              <article class="project-subcard">
+                <div class="project-top">
+                  <div class="project-logo blue"><i class="fa-solid fa-expand"></i></div>
+                  <h3>Qonductor AR Tracking</h3>
+                </div>
+                <p>AR based tracking service for healthcare workflows.</p>
+                <div class="tech-tags">
+                  <span>Spring Boot</span>
+                  <span>REST APIs</span>
+                  <span>GCP</span>
+                </div>
+                <a href="#" class="btn-navy-pill">View Project <i class="fa-solid fa-arrow-right"></i></a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Row 3: Education + Contact Me -->
+        <section class="card card-education" id="education">
+          <div class="card-header">
+            <div class="card-title-group">
+              <span class="section-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+              <h2>Education</h2>
+            </div>
+          </div>
+          <div class="card-body education-body">
+            <div class="edu-seal" aria-hidden="true">
+              <i class="fa-solid fa-landmark"></i>
+            </div>
+            <div class="edu-details">
+              <h3>B.Tech in Computer Engineering</h3>
+              <p>Department of Technology, Shivaji University</p>
+              <p class="edu-meta">Graduated: 2021 &nbsp;|&nbsp; 76%</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="card card-contact" id="contact">
+          <div class="card-header">
+            <div class="card-title-group">
+              <span class="section-icon"><i class="fa-solid fa-envelope"></i></span>
+              <h2>Contact Me</h2>
+            </div>
+          </div>
+          <div class="card-body">
+            <p class="contact-sub">Let's connect! Feel free to reach out for collaboration or opportunities.</p>
+            <div class="contact-row">
+              <div class="contact-items">
+                <a href="mailto:pragati.patil@example.com"><i class="fa-solid fa-envelope"></i> pragati.patil@example.com</a>
+                <a href="tel:+919876543210"><i class="fa-solid fa-phone"></i> +91 98765 43210</a>
+                <span><i class="fa-solid fa-location-dot"></i> Pune, India</span>
+              </div>
+              <div class="contact-socials">
+                <a href="https://linkedin.com" target="_blank" rel="noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://x.com" target="_blank" rel="noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer with Curved Gold Accent -->
+    <footer class="footer">
+      <div class="footer-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+          <path d="M0,0 C480,45 960,-10 1440,26 L1440,48 L0,48 Z" fill="#F4B41A"></path>
+          <path d="M0,10 C480,50 960,-2 1440,34 L1440,48 L0,48 Z" fill="#071936"></path>
+        </svg>
+      </div>
+      <div class="container footer-inner">
+        <p>© 2025 Pragati Patil. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <span>•</span>
+          <a href="#about">About</a>
+          <span>•</span>
+          <a href="#skills">Skills</a>
+          <span>•</span>
+          <a href="#projects">Projects</a>
+          <span>•</span>
+          <a href="#contact">Contact</a>
+        </div>
+        <p class="footer-credit">Made with <span class="heart">♥</span> using HTML, CSS &amp; JavaScript</p>
+      </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="mobile-bottom-nav" aria-label="Mobile Quick Navigation">
+      <a href="#home" class="active"><i class="fa-solid fa-house"></i><span>Home</span></a>
+      <a href="#projects"><i class="fa-solid fa-code"></i><span>Projects</span></a>
+      <a href="#contact"><i class="fa-solid fa-envelope"></i><span>Contact</span></a>
     </nav>
-</header>
+  </div>
 
-<main class="minimal-hero">
-    <div class="photo-box">
-        <img src="./a6c65678-b76f-42a3-b8b4-d26c2a0f6247.webp" alt="Portrait of Pragati Patil">
-    </div>
-
-    <div class="intro-box">
-        <p class="role-label">Software Engineer</p>
-        <h1>Hey, I am <span>Pragati Patil</span></h1>
-        <p class="bio-text">
-            Java Backend Developer with 3.2 years of experience building scalable,
-            reliable backend systems using Java, Spring Boot, Microservices, and Cloud Technologies.
-        </p>
-
-        <ul class="skill-list" aria-label="Core technologies">
-            <li><i class="devicon-java-plain colored" aria-hidden="true"></i> Java</li>
-            <li><i class="devicon-spring-original colored" aria-hidden="true"></i> Spring Boot</li>
-            <li>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
-                    <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
-                    <rect x="8.5" y="14" width="7" height="7" rx="1.5"></rect>
-                    <path d="M6.5 10v4"></path>
-                    <path d="M17.5 10v4"></path>
-                </svg>
-                Microservices
-            </li>
-            <li><i class="devicon-postgresql-plain colored" aria-hidden="true"></i> PostgreSQL</li>
-            <li><i class="devicon-googlecloud-plain colored" aria-hidden="true"></i> Google Cloud</li>
-            <li><i class="devicon-docker-plain colored" aria-hidden="true"></i> Docker</li>
-            <li><i class="devicon-kubernetes-plain colored" aria-hidden="true"></i> Kubernetes</li>
-        </ul>
-    </div>
-</main>
-
-<script>
-    function toggleMenu() {
-        const drawer = document.getElementById("mobile-menu");
-        const button = document.querySelector(".menu-toggle");
-        const isOpen = drawer.classList.toggle("open");
-        button.textContent = isOpen ? "Close" : "Menu";
-        button.setAttribute("aria-expanded", String(isOpen));
-    }
-
-    function closeMenu() {
-        const drawer = document.getElementById("mobile-menu");
-        const button = document.querySelector(".menu-toggle");
-        drawer.classList.remove("open");
-        button.textContent = "Menu";
-        button.setAttribute("aria-expanded", "false");
-    }
-</script>
-
+  <script src="script.js"></script>
 </body>
 </html>
